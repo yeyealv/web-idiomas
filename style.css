@@ -1,0 +1,210 @@
+body {
+   background-image: url("https://media.istockphoto.com/id/1312314989/es/vector/azulejos-de-metro-blanco-fondo-sin-costuras-patr%C3%B3n-horizontal-de-ladrillo-subterr%C3%A1neo-para.jpg?s=612x612&w=0&k=20&c=xUr9vfjj_knUZvKCCuMYFkdLuDZe5w0N0dZ8_s0EvVQ=");
+   background-repeat: no-repeat;
+  background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+header {
+  background-image: url("https://humanidades.com/wp-content/uploads/2018/10/idiomas-2-e1582130420902.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+    background-color: #626589;
+    color: #ffffff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;  
+    justify-content: space-between;
+}
+
+header .logo {
+    height: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.cursos {
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.cursos article {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+footer {
+   background-image: url("https://wallpapers.com/images/hd/black-brick-wall-tiles-rc0x6jehi7y9xd0c.jpg");
+   background-repeat: no-repeat;
+  background-size: cover;
+    text-align: center;
+    padding: 10px;
+    background-color: #17b298;
+    color: #fff;
+    margin-top: 20px;
+}
+
+form input, form select, form textarea, form button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+form button {
+    background-color: #004080;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; 
+  margin-top: 10px;
+}
+
+nav li {
+  margin: 5px 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #0055aa;
+  border-radius: 5px;
+}
+
+.hero {
+  background-color: #3a83cd;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.1rem;
+}
+
+.hero a {
+  background-color: rgb(8, 8, 8);
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cursos-destacados {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cursos {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center;
+  gap: 20px;
+}
+
+.cursos article {
+  background: white;
+  border-radius: 10px;
+  width: 300px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.cursos article:hover {
+  transform: scale(1.03);
+}
+
+.cursos img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.cursos h3 {
+  margin-top: 10px;
+  color: #003366;
+}
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 1.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .cursos article {
+    width: 90%; 
+  }
+}
+
